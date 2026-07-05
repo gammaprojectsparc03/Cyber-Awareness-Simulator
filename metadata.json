@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Cyber Simulator Awareness",
+  "description": "An educational cybersecurity simulation platform that teaches students security concepts through active experiences and storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

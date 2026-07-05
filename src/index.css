@@ -1,0 +1,530 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-cyber-dark: #050816;
+  --color-cyber-gray: #0B1120;
+  --color-cyber-light: #0f172a;
+  --color-neon-blue: #00E5FF;
+  --color-neon-cyan: #22D3EE;
+  --color-neon-pink: #EC4899;
+  --color-neon-purple: #A855F7;
+  --color-neon-orange: #FB923C;
+  --color-neon-green: #00FF9D;
+}
+
+/* Global Platform Redesign to Immersive Cyberpunk-Neon Environment */
+body {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+body:not(.light-theme) {
+  background-color: #050816 !important;
+  color: #F8FAFC !important;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(0, 229, 255, 0.04) 0%, transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.04) 0%, transparent 50%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Base Headings & typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Space Grotesk", sans-serif !important;
+  letter-spacing: -0.02em;
+}
+
+/* Convert Standard UI Cards to High-Fidelity Cyber Glassmorphic Enclosures */
+body:not(.light-theme) .bg-white {
+  background-color: rgba(15, 23, 42, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(0, 229, 255, 0.2) !important;
+  box-shadow: 
+    0 10px 30px -10px rgba(0, 0, 0, 0.7),
+    0 0 15px rgba(0, 229, 255, 0.03),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+/* Card Hover Accent Glows */
+body:not(.light-theme) .bg-white:hover {
+  border-color: rgba(0, 229, 255, 0.45) !important;
+  box-shadow: 
+    0 15px 40px -10px rgba(0, 229, 255, 0.08),
+    0 0 25px rgba(0, 229, 255, 0.12),
+    inset 0 1px 1px rgba(255, 255, 255, 0.08) !important;
+  transform: translateY(-2px);
+}
+
+/* Secondary Backgrounds & Panel Containers */
+body:not(.light-theme) .bg-slate-50, body:not(.light-theme) .bg-\[\#F8FAFC\], body:not(.light-theme) .bg-slate-100, body:not(.light-theme) .bg-slate-150 {
+  background-color: rgba(11, 17, 32, 0.9) !important;
+  border-color: rgba(168, 85, 247, 0.15) !important;
+}
+
+/* Color Palette Variable Overrides */
+body:not(.light-theme) .text-slate-900, body:not(.light-theme) .text-slate-800, body:not(.light-theme) .text-slate-700, body:not(.light-theme) .text-slate-850 {
+  color: #F8FAFC !important;
+}
+
+body:not(.light-theme) .text-slate-500, body:not(.light-theme) .text-slate-450, body:not(.light-theme) .text-slate-400 {
+  color: #94A3B8 !important;
+}
+
+body:not(.light-theme) .border-slate-200, body:not(.light-theme) .border-slate-100 {
+  border-color: rgba(0, 229, 255, 0.18) !important;
+}
+
+/* Cockpit Navigation Sidebar Customization */
+body:not(.light-theme) aside {
+  background-color: #0b1120 !important;
+  border-right: 1px solid rgba(0, 229, 255, 0.25) !important;
+  box-shadow: 5px 0 25px rgba(0, 0, 0, 0.5) !important;
+}
+
+body:not(.light-theme) aside h1, body:not(.light-theme) aside span {
+  text-shadow: 0 0 8px rgba(0, 229, 255, 0.5);
+}
+
+/* Desktop & Mobile Header overlays */
+body:not(.light-theme) header {
+  background-color: rgba(5, 8, 22, 0.85) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid rgba(168, 85, 247, 0.2) !important;
+}
+
+/* Cyber Button Overrides: Turn simple button classes into neon interactives */
+.bg-blue-600, .bg-blue-650 {
+  background: linear-gradient(135deg, #00E5FF 0%, #22D3EE 100%) !important;
+  color: #050816 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.4) !important;
+  transition: all 0.25s ease !important;
+  border: none !important;
+}
+
+.bg-blue-600:hover, .bg-blue-650:hover {
+  filter: brightness(1.15) !important;
+  box-shadow: 0 0 25px rgba(0, 229, 255, 0.65) !important;
+}
+
+/* Interactive Sidebar Active buttons */
+.bg-blue-5 {
+  background-color: rgba(0, 229, 255, 0.1) !important;
+  border-left: 3px solid #00E5FF !important;
+  color: #00E5FF !important;
+}
+
+.bg-blue-50 {
+  background-color: rgba(0, 229, 255, 0.08) !important;
+  color: #00E5FF !important;
+  border: 1px solid rgba(0, 229, 255, 0.25) !important;
+}
+
+/* Progress Slider Bars */
+.bg-blue-600.h-full {
+  background: linear-gradient(90deg, #00E5FF, #A855F7, #EC4899) !important;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.6) !important;
+}
+
+/* Form Controls & inputs */
+body:not(.light-theme) input[type="text"], body:not(.light-theme) input[type="email"], body:not(.light-theme) input[type="password"], body:not(.light-theme) select, body:not(.light-theme) textarea {
+  background-color: rgba(5, 8, 22, 0.8) !important;
+  border: 1px solid rgba(0, 229, 255, 0.25) !important;
+  color: #F8FAFC !important;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.6) !important;
+}
+
+body:not(.light-theme) input[type="text"]:focus, body:not(.light-theme) input[type="email"]:focus, body:not(.light-theme) input[type="password"]:focus, body:not(.light-theme) select:focus, body:not(.light-theme) textarea:focus {
+  border-color: #00E5FF !important;
+  outline: none !important;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.4), inset 0 2px 4px rgba(0,0,0,0.6) !important;
+}
+
+/* Badge colors custom indicators */
+.bg-emerald-50, .bg-emerald-100 {
+  background-color: rgba(0, 255, 157, 0.12) !important;
+  color: #00FF9D !important;
+  border-color: rgba(0, 255, 157, 0.3) !important;
+}
+
+.bg-pink-50, .bg-pink-100 {
+  background-color: rgba(236, 72, 153, 0.12) !important;
+  color: #EC4899 !important;
+  border-color: rgba(236, 72, 153, 0.3) !important;
+}
+
+.bg-orange-50, .bg-orange-100 {
+  background-color: rgba(251, 146, 60, 0.12) !important;
+  color: #FB923C !important;
+  border-color: rgba(251, 146, 60, 0.3) !important;
+}
+
+.bg-purple-50, .bg-purple-100 {
+  background-color: rgba(168, 85, 247, 0.12) !important;
+  color: #A855F7 !important;
+  border-color: rgba(168, 85, 247, 0.3) !important;
+}
+
+/* Interactive scanning animations overlay */
+.cyber-scanner-overlay {
+  position: relative;
+}
+.cyber-scanner-overlay::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00E5FF, transparent);
+  box-shadow: 0 0 8px #00E5FF;
+  animation: scanning 4s linear infinite;
+  pointer-events: none;
+}
+
+/* Utility Layout overrides */
+.glass-cyber {
+  background: rgba(15, 23, 42, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(0, 229, 255, 0.2) !important;
+}
+
+.glass-card-neon {
+  background: rgba(15, 23, 42, 0.9) !important;
+  backdrop-filter: blur(18px) !important;
+  border: 1.5px solid #00E5FF !important;
+  box-shadow: 0 0 25px rgba(0, 229, 255, 0.15) !important;
+}
+
+/* Animations declarations */
+@keyframes scanning {
+  0% { top: 0%; opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  105% { top: 100%; opacity: 0; }
+}
+
+.scanner-line {
+  animation: scanning 10s linear infinite;
+}
+
+/* High-Contrast Cyber Certificate CSS specifications to avoid global overrides and ensure absolute visibility */
+.cyber-cert-card {
+  background-color: #070a13 !important; /* Rich deep black-navy */
+  color: #FFFFFF !important;
+  border: 5px double #00E5FF !important;
+  border-radius: 12px !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.95) !important;
+  opacity: 1 !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Solid high-visibility text classes for critical info (pure bright white #FFFFFF) */
+.cyber-cert-recipient {
+  color: #FFFFFF !important;
+  font-size: 1.6rem !important;
+  font-weight: 900 !important; /* Font weight increased */
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.4) !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+.cyber-cert-title {
+  color: #FFFFFF !important;
+  font-size: 1.8rem !important;
+  font-weight: 950 !important; /* Boldest possible */
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.cyber-cert-qualification {
+  color: #FFFFFF !important;
+  font-weight: 850 !important;
+  opacity: 1 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.cyber-cert-text-white {
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.cyber-cert-text-cyan {
+  color: #22D3EE !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* Slightly muted but clearly readable supporting metadata for accessibility standards (WCAG AAA) */
+.cyber-cert-text-muted {
+  color: #CBD5E1 !important; /* High contrast light slate grey */
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.cyber-cert-organization {
+  color: #A5F3FC !important;
+  font-weight: 700 !important;
+  font-family: inherit;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  opacity: 1 !important;
+}
+
+.cyber-cert-signature-name {
+  color: #E2E8F0 !important; /* Muted slate white signature */
+  font-family: serif !important;
+  font-weight: 700 !important;
+  font-style: italic !important;
+  opacity: 1 !important;
+}
+
+/* Print Optimization for Credentials & Certificates */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+
+  body, html, #root {
+    background-color: #050816 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    width: 297mm !important;
+    height: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  /* Hide unnecessary interface elements completely */
+  header, footer, aside, nav, button, select, input,
+  .no-print, [role="tablist"], #rewards_notification {
+    display: none !important;
+  }
+
+  /* Make sure background colors and borders show correctly */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Centered and scaled print-optimized layout container */
+  .preview-modal-overlay {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 297mm !important;
+    height: 210mm !important;
+    background-color: #050816 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    z-index: 999999 !important;
+  }
+
+  .preview-modal-content {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 297mm !important;
+    height: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  /* Hide print modal toolbar and description text */
+  .preview-modal-content > div:not(.p-6) {
+    display: none !important;
+  }
+
+  .preview-modal-content div.p-6 {
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  /* Scale outer layout */
+  .cyber-cert-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    width: 275mm !important; /* Fits perfectly with landscape safety margins */
+    height: 190mm !important;
+    margin: auto !important;
+    padding: 18mm !important;
+    background-color: #0B1120 !important;
+    border: 5mm double #00E5FF !important;
+    box-sizing: border-box !important;
+    page-break-inside: avoid !important;
+    border-radius: 12px !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ==================== HIGH-FIDELITY CYBER RESILIENT LIGHT THEME ==================== */
+body.light-theme {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(14, 165, 233, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 50%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.02) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px !important;
+}
+
+body.light-theme .bg-white {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(14, 165, 233, 0.3) !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05) !important;
+  color: #0F172A !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+body.light-theme .bg-white:hover {
+  border-color: rgba(14, 165, 233, 0.6) !important;
+  box-shadow: 0 15px 30px rgba(14, 165, 233, 0.12) !important;
+  transform: translateY(-1px);
+}
+
+body.light-theme .bg-slate-50, 
+body.light-theme .bg-\[\#F8FAFC\], 
+body.light-theme .bg-slate-100, 
+body.light-theme .bg-slate-150,
+body.light-theme .bg-[#0f1322]\/85,
+body.light-theme .bg-[#070a13] {
+  background-color: #F1F5F9 !important;
+  border-color: rgba(148, 163, 184, 0.2) !important;
+  color: #0F172A !important;
+}
+
+body.light-theme .bg-slate-950,
+body.light-theme .bg-[#0a0d18],
+body.light-theme .bg-slate-950\/20,
+body.light-theme .bg-slate-950\/80,
+body.light-theme .bg-slate-950\/90 {
+  background-color: #E2E8F0 !important;
+  border-color: rgba(148, 163, 184, 0.25) !important;
+  color: #0F172A !important;
+}
+
+body.light-theme .text-white,
+body.light-theme .text-slate-100,
+body.light-theme .text-slate-200,
+body.light-theme .text-slate-300,
+body.light-theme .text-slate-900, 
+body.light-theme .text-slate-800, 
+body.light-theme .text-slate-700,
+body.light-theme .text-slate-850 {
+  color: #0F172A !important;
+}
+
+body.light-theme .text-slate-400,
+body.light-theme .text-slate-450,
+body.light-theme .text-slate-505,
+body.light-theme .text-slate-500 {
+  color: #475569 !important;
+}
+
+body.light-theme .text-indigo-400,
+body.light-theme .text-cyan-400,
+body.light-theme .text-purple-400 {
+  color: #2563EB !important;
+}
+
+body.light-theme .border-slate-200, 
+body.light-theme .border-slate-100,
+body.light-theme .border-white\/10,
+body.light-theme .border-white\/\[0\.08\],
+body.light-theme .border-white\/\[0\.05\],
+body.light-theme .border-cyan-500\/20,
+body.light-theme .border-cyan-500\/40 {
+  border-color: rgba(148, 163, 184, 0.25) !important;
+}
+
+body.light-theme aside {
+  background-color: #F8FAFC !important;
+  border-right: 1px solid rgba(148, 163, 184, 0.3) !important;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05) !important;
+}
+
+body.light-theme aside h1, body.light-theme aside span {
+  text-shadow: none !important;
+  color: #0F172A !important;
+}
+
+body.light-theme header {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.3) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+body.light-theme input[type="text"], 
+body.light-theme input[type="email"], 
+body.light-theme input[type="password"], 
+body.light-theme select, 
+body.light-theme textarea,
+body.light-theme .bg-slate-950 input {
+  background-color: #FFFFFF !important;
+  border: 1px solid #CBD5E1 !important;
+  color: #0F172A !important;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.05) !important;
+}
+
+body.light-theme input[type="text"]:focus, 
+body.light-theme input[type="email"]:focus, 
+body.light-theme input[type="password"]:focus, 
+body.light-theme select:focus, 
+body.light-theme textarea:focus {
+  border-color: #2563EB !important;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2) !important;
+}
+
+body.light-theme .bg-[#0f1322]\/85 {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(148, 163, 184, 0.2) !important;
+}
+
